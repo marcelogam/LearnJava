@@ -1,0 +1,102 @@
+Orientado a Objetos X Paradigmas Estruturado
+
+| Paradigma Estruturado     | Orientação a Objetos                  |
+| ------------------------- | ------------------------------------- |
+| baseado em funções        | baseado em objetos                    |
+| dados e funções separados | dados e funções juntos                |
+| foco no algoritmo         | foco no modelo do sistema             |
+| mais simples              | mais organizado para sistemas grandes |
+
++ Paradigma Estruturado
+
+Na programação estruturada, o programa é organizado em funções ou procedimentos que executam tarefas.
+    > A lógica do programa é baseada em:
+        .sequência
+        .decisão (if, switch)
+        .repetição (for, while)
+
+    > Características:
+        .dados e funções geralmente ficam separados
+        .foco na execução de passos do algoritmo
+        .mais simples e direto
+
++Programação Orientada a Objetos
+
+Na orientação a objetos, o programa é organizado em objetos, que combinam:
+    .dados (atributos)
+    .comportamentos (métodos)
+
+Tudo gira em torno de classes e objetos.
+
+Conceitos principais:
+    .encapsulamento
+    .herança
+    .polimorfismo
+    .abstração
+
+Vantagens O. O.
+    .Reuso de Codigo
+    .Refelte o mundo real
+    .Facilita Manutencao no Codigo
+
+herança: permite reutilizacao da estrutura e do comportamento de um classe
+    Animal -> Mamifero -> Canino -> Lobo
+
+    Exemplo:
+        class Animal {
+            void fazerSom() {
+                System.out.println("O animal faz um som");
+            }
+        }
+
+        class Cachorro extends Animal {
+            void latir() {
+                System.out.println("Au au");
+            }
+        }
+
+        public class Main {
+            public static void main(String[] args) {
+                Cachorro dog = new Cachorro();
+                dog.fazerSom();
+                dog.latir();
+            }
+        }
+
+    Palavra-chave da herenca em Java:
+        "extends"
+
+polimorfismo: Habilidade de variavies terem "mais de um tipo"
+    
+    Exemplo:
+        class Animal {
+            void fazerSom() {
+                System.out.println("Som de animal");
+            }
+        }
+
+        class Cachorro extends Animal {
+            void fazerSom() {
+                System.out.println("Au au");
+            }
+        }
+
+        class Gato extends Animal {
+            void fazerSom() {
+                System.out.println("Miau");
+            }
+        }
+
+        public class Main {
+            public static void main(String[] args) {
+                Animal a1 = new Cachorro();
+                Animal a2 = new Gato();
+
+                a1.fazerSom();
+                a2.fazerSom();
+            }
+        }
+
+        Saida:
+            Au au
+            Miau

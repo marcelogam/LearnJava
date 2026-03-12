@@ -1,0 +1,17 @@
+# arquivos compilados
+*.class
+
+# pasta de build
+/build/
+/out/
+/target/
+
+# arquivos do sistema
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# logs
+*.log

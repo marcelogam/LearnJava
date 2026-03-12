@@ -1,0 +1,3 @@
+Geralmente a classe é no padrão CamelCase
+
+CaseSensitive

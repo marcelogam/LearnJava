@@ -1,0 +1,19 @@
+Varieavel:
+
+<tipo> <nome da variavel>;
+<tipo> <nome da variavel> = <valor>;
+
+
+Tipo primitivos:
+    .Inteiros
+        -byte (8 bitis)
+        -short (16 bitis)
+        -int (32 bitis)
+        -long (64 bitis)
+        -char
+    .Ponto Flutuante
+        -float (32 bitis)
+        -double (64 bitis)
+    .Char
+    .Boolean
+    .Literais
